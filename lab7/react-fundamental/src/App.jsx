@@ -5,7 +5,8 @@
 // the tag must closed
 // component first character must be capital
 
-import BookList from "./components/BookList";
+//import BookList from "./components/BookList";
+import SeriesList from "./components/SeriesList";
 
 
 
@@ -15,7 +16,7 @@ export default function App() {
 return (
    <>
     <h1>Hello React</h1>
-    <BookList />
+    <SeriesList/>
   </>
 );
 }
