@@ -5,20 +5,19 @@
 // the tag must closed
 // component first character must be capital
 
+//import { useState } from "react";
+//import MyButton from "./components/MyButton";
+//import Product from "./components/Product";
+//import Products from "./components/Products";
+import Products19 from "./components/Products19";
+//import StateTest from "./components/StateTest";
+
 //import BookList from "./components/BookList";
-import SeriesList from "./components/SeriesList";
+//import SeriesList from "./components/SeriesList";
 
 
 
 export default function App() {
   
-
-return (
-   <>
-    <h1>Hello React</h1>
-    <SeriesList/>
-  </>
-);
+  return <Products19/>
 }
-
-App();
